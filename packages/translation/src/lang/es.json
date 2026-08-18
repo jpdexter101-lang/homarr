@@ -1442,7 +1442,7 @@
     "iconPicker": {
       "label": "URL del icono",
       "description": "Busca en la biblioteca, pega una URL de imagen o sube un archivo.",
-      "header": "Escribe nombre u objetos para filtrar iconos... Homarr buscará a través de iconos {countIcons} por ti.",
+      "header": "Buscar imágenes {countIcons} por nombre",
       "headerLoading": "Buscar imágenes por nombre",
       "clear": "Borrar imagen",
       "uploadImage": "Subir imagen",
@@ -2641,7 +2641,7 @@
             "today": "Hoy",
             "24h": "Últimas 24 horas",
             "7d": "Últimos 7 días",
-            "30d": "",
+            "30d": "Últimos 30 días",
             "month": "",
             "lastMonth": ""
           }
@@ -3093,7 +3093,7 @@
       "option": {
         "albumId": {
           "label": "ID de álbum",
-          "description": "Este es un identificador único que se refiere a un álbum de Immich. Puedes encontrarlo abriendo un álbum y copiando el ID que se muestra en la URL. Como por ejemplo: 'a21aca09-9f05-47dc-b1a1-7b53c547226e'"
+          "description": "Este es un identificador único que se refiere a un álbum de Immich. Puedes encontrarlo abriendo un álbum y copiando el ID que se muestra en la URL. Como por ejemplo: 'a21aca09-9f05-47dc-b1a1-7b53c547226e'."
         },
         "rotationIntervalSeconds": {
           "label": "Intervalo de actualización en segundos",
